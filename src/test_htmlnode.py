@@ -3,13 +3,13 @@ from htmlnode import HTMLNode
 
 
 class TestTextNode(unittest.TestCase):
-    def test_props_to_html_anchor(self):
+    def test_props_to_html(self):
         # HTML node representing an anchor tag
         node = HTMLNode("a", "hello world", None, {
             "href": "https://www.google.com",
             "target": "_blank",
         })
-        expected = 'href="https://www.google.com" target="_blank"'
+        expected = ' href="https://www.google.com" target="_blank"'
         self.assertEqual(node.props_to_html(), expected)
 
     def test_values(self):
