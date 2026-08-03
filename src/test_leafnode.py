@@ -1,5 +1,5 @@
 import unittest
-from htmlnode import LeafNode
+from leafnode import LeafNode
 
 
 class TestTextNode(unittest.TestCase):
